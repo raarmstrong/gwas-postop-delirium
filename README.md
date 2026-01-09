@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/1131018490.svg)](https://doi.org/10.5281/zenodo.18196798)
+
 This repository contains the scripts and workflows used in the analyses for the paper "The genetic architecture of postoperative delirium after major surgery and its relationship with non-postoperative neurocognitive conditions". 
 
 The scripts are designed to process UK Biobank data including linked HES data, perform case-control GWAS using REGENIE, and analyze polygenic risk scores.
